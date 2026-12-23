@@ -1,11 +1,11 @@
-👋 안녕하세요 (Hello)! I'm @ayandamzolo, a Full-Stack Developer passionate about building robust back-end systems and seamless user experiences. With a background in software development from TUT, specializing in C++, I excel in crafting solutions that combine functionality, performance, and a user-first approach.
+Full-stack engineer in Gauteng, South Africa. Currently the sole developer on a multi-tenant lending platform and a fibre sales platform.
 
-🌱 Currently, I'm advancing my full-stack skills with hands-on experience in Laravel, Inertia.js, Vue.js, and tools like Redis and AWS. My toolkit includes languages and frameworks like JavaScript, HTML, CSS, React, and C++, as well as databases like MySQL, PostgreSQL, and MinIO. This blend of technologies allows me to deliver comprehensive, high-performing solutions.
+**I work with:** Laravel, PHP, Vue, TypeScript, MySQL, PostgreSQL, Supabase, Docker and AWS (Certified Cloud Practitioner).
 
-💻 Collaboration is where innovation thrives! From optimizing database performance to implementing intuitive UI and complex back-end logic, I'm always excited to collaborate on projects that push the boundaries of what's possible.
+**My projects:** [ModernTsonga](https://moderntsonga.netlify.app) · [Loyalty Card Wallet](https://my-loyalty-card.netlify.app) · [Persona ZA](https://persona-za.netlify.app) · [BillWell](https://billwell.netlify.app)
 
-📫 Want to connect? Drop me a line at ayandamzolo11@gmail.com. Let's team up to create something remarkable!
+Open to backend, full-stack and cloud roles.
 
-😄 Pronouns: She/Her
+[Portfolio](https://ayandamzolo.netlify.app) · [LinkedIn](https://www.linkedin.com/in/mitchelle-mzolo-4a87b11b5/) · ayandamzolo11@gmail.com
 
-⚡ Fun Fact: In addition to coding, I can hold a conversation in Korean, bridging cultures and languages one line of code at a time!
+She/her. I can hold a conversation in Korean.
